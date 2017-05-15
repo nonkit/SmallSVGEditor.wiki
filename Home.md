@@ -6,7 +6,7 @@ Small SVG Editor is a simple SVG editor written in Small Basic.
 
 With Small SVG Editor you can edit SVG (Scalable Vector Graphics).  This program is written in Microsoft Small Basic programming language.
 
-![screen shot](Home_SmallSVGEditor_1_98b.PNG)
+![screen shot](https://github.com/nonkit/SmallSVGEditor/wiki/Home_SmallSVGEditor_1_98b.PNG)
 
 This repository holds Small SVG Editor 1.9x.  This software is a beta version of successor from Shapes editor written in Small Basic program language.  Small Basic is one of .NET Framework language.
 
